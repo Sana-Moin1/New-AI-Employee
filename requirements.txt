@@ -1,0 +1,53 @@
+# AI Employee - Bronze Tier Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core Dependencies
+# =================
+
+# File system watching
+watchdog>=3.0.0
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# ===========================================
+# Optional Dependencies (for future tiers)
+# ===========================================
+
+# Gmail API (Silver/Gold tier)
+# google-auth>=2.0.0
+# google-auth-oauthlib>=1.0.0
+# google-auth-httplib2>=0.1.0
+# google-api-python-client>=2.0.0
+
+# WhatsApp automation (Silver/Gold tier)
+# playwright>=1.40.0
+
+# HTTP requests (for API calls)
+# requests>=2.31.0
+
+# Data processing
+# pandas>=2.0.0
+
+# Testing
+# pytest>=7.0.0
+# pytest-asyncio>=0.21.0
+
+# Development
+# black>=23.0.0
+# flake8>=6.0.0
+# mypy>=1.0.0
+
+# ===========================================
+# Installation Commands
+# ===========================================
+# Bronze Tier (minimum):
+#   pip install -r requirements.txt
+#
+# Full installation (all tiers):
+#   pip install -r requirements.txt
+#   playwright install
+#
+# Development setup:
+#   pip install -r requirements.txt
+#   pip install -r requirements-dev.txt
